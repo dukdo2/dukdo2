@@ -7,9 +7,10 @@
 
 | 제품 | 설명 | 받기 |
 |---|---|---|
-| **[또또집](https://github.com/dukdo2/DdoddoZip)** | 광고 없는 가벼운 Windows 압축 프로그램. 한글 파일명 자동 처리, 탐색기 우클릭 메뉴, AES-256 | [Windows 설치 파일](https://github.com/dukdo2/DdoddoZip/releases/latest) |
-| **[또또변환기](https://github.com/dukdo2/DdoddoConvert)** | 확장자만 바꾸지 않고 진짜 형식으로 바꾸는 변환 프로그램. HWP·PDF·로컬 AI 배경 지우기·영상 GIF | [Windows 설치 파일](https://github.com/dukdo2/DdoddoConvert/releases/latest) |
-| **또또하늘** | WHO 기준으로 보여 주는 미세먼지 앱. 나쁜 날만 알림 (Android · 2,500원) | [Google Play](https://play.google.com/store/apps/details?id=com.ddoddo.haneul) |
+| **[또또집](https://github.com/dukdo2/DdoddoZip)** | 광고 없는 가벼운 Windows 압축 프로그램. 한글 파일명 자동 처리, 탐색기 우클릭 메뉴, AES-256, 5개 언어 지원 | [Windows 설치 파일](https://github.com/dukdo2/DdoddoZip/releases/latest) |
+| **[또또변환기](https://github.com/dukdo2/DdoddoConvert)** | 확장자만 바꾸지 않고 진짜 형식으로 바꾸는 변환 프로그램. HWP·PDF·로컬 AI 배경 지우기·EXIF·변환 프리셋·한/영 화면 | [Windows 설치 파일](https://github.com/dukdo2/DdoddoConvert/releases/latest) |
+| **[또또PDF리더](https://github.com/ddoddocompany/DdoddoPDF)** | 광고·로그인 없이 PDF와 마크다운(`.md`)을 한 창에서 가볍게 여는 Windows 문서 뷰어 | [Windows 설치 파일](https://github.com/ddoddocompany/DdoddoPDF/releases/latest) |
+| **또또하늘** | WHO 기준으로 보여 주는 미세먼지 앱. 나쁜 날만 알림, 태블릿·폴더블 2분할 지원 (Android · 2,500원) | [Google Play](https://play.google.com/store/apps/details?id=com.ddoddo.haneul) |
 | **또또토글** | 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끄는 앱 (Android · 2,500원) | [Google Play](https://play.google.com/store/apps/details?id=com.devmodetoggle.app) |
 | **Gangchi and Sharks!** | 강치를 밀어 상어를 피하는 가벼운 게임 (Android · 무료) | [Google Play](https://play.google.com/store/apps/details?id=com.KDD.Gangchi) |
 
